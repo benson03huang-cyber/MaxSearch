@@ -12,34 +12,30 @@ Planned integrations include Google Search Console, Google Analytics 4 (GA4), an
 
 ## Try the guided demo
 
-Imagine preparing a weekly client report. Expand a question to explore two weeks of fictional data for one brand.
+Follow **Ridgeline**, a fictional trail running shoe brand, through two reporting views. Both use simulated data. The first compares brands in week six. The second shows how Ridgeline reached that point.
+
+### GEO competitive benchmark
+
+![Animated GEO benchmark comparing Ridgeline, Summit Arc, and Fellworks on ChatGPT, Gemini, and Perplexity.](assets/demo/geo-benchmark.gif)
+
+Summit Arc appeared in 78% of sampled answers, Fellworks in 67%, and Ridgeline in 21%. The animation highlights a different engine every six seconds.
 
 <details>
-<summary>How did Google Search clicks and organic search traffic change?</summary>
+<summary>Why might Summit Arc appear more often?</summary>
 
-| Metric | Last week | This week | Change |
-| --- | ---: | ---: | ---: |
-| Google Search clicks (Search Console) | 1,000 | 1,200 | +20% |
-| Organic search sessions (GA4) | 900 | 990 | +10% |
+- **ChatGPT:** 31 answers cited an independent review naming Summit Arc, compared with 7 for Ridgeline. Check whether reviewers cover both brands for the same buying questions.
+- **Gemini:** 24 answers cited a fit guide for Summit Arc, compared with 6 for Ridgeline. Compare how clearly each guide addresses sizing and width.
+- **Perplexity:** 28 answers cited a terrain comparison featuring Summit Arc, compared with 8 for Ridgeline. Check whether Ridgeline appears in comparisons for mud, rock, and mixed trails.
 
-Both increased. The first metric counts clicks from Google Search results. The second counts website sessions attributed to organic search.
+Each engine answered the same 100 prompts once. An answer can mention several brands. These citation patterns suggest explanations to investigate; they do not establish how the engines rank brands.
 
 </details>
 
-<details>
-<summary>Which AI platforms mentioned the brand more often?</summary>
+### SEO + GEO performance dashboard
 
-Each week, the same ten prompts produced ten responses per platform. The table counts responses that mentioned the brand.
+![Animated six-week dashboard showing Google Search clicks, organic sessions, and AI brand mentions for Ridgeline.](assets/demo/seo-geo-overview.gif)
 
-| Platform | Last week | This week |
-| --- | ---: | ---: |
-| ChatGPT | 3/10 | 5/10 |
-| Gemini | 4/10 | 4/10 |
-| Perplexity | 2/10 | 3/10 |
-
-In this sample, ChatGPT showed the largest increase, from three mentions to five.
-
-</details>
+From week five to week six, Google Search clicks grew **20%** (1,000 to 1,200), GA4 organic sessions grew **10%** (900 to 990), and AI mention rate rose **3 percentage points** (18% to 21%). The charts share a weekly timeline so you can compare when each metric moved. Clicks and sessions count different events, and neither measures visits attributable to AI mentions.
 
 ## Initial feature scope
 
